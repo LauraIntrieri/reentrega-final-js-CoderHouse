@@ -1,0 +1,134 @@
+[
+    {
+        "id": 1,
+        "nombre": "Cartera Casual Black",
+        "precio": 4500,
+        "imagen": "../imagenes/1carteras/cartera black.jpg"
+    },
+
+    {
+        "id": 2,
+        "nombre": "Cartera Casual Brown",
+        "precio": 4000,
+        "imagen": "../imagenes/1carteras/cartera brown.jpg"
+    },
+
+    {
+        "id": 3,
+        "nombre": "Cartera Casual Gold",
+        "precio": 5500,
+        "imagen": "../imagenes/1carteras/cartera gold.jpg"
+    },
+
+    {
+        "id": 4,
+        "nombre": "Cartera Casual White",
+        "precio": 4800,
+        "imagen": "../imagenes/1carteras/cartera white.jpg"
+    },
+
+    {
+        "id": 5,
+        "nombre": "Mochila Beige",
+        "precio": 5000,
+        "imagen": "../imagenes/2mochilas-bolsos/mochila-beige.jpg"
+    },
+
+    {
+        "id": 6,
+        "nombre": "Mochila Combinada",
+        "precio": 5500,
+        "imagen": "../imagenes/2mochilas-bolsos/mochila-combinada.jpg"
+    },
+
+    {
+        "id": 7,
+        "nombre": "Billetera Simple",
+        "precio": 1000,
+        "imagen": "../imagenes/3.billeteras-tarjeteros/billetera-simple.jpg"
+    },
+
+    {
+        "id": 8,
+        "nombre": "Billetera Grande",
+        "precio": 2200,
+        "imagen": "../imagenes/3.billeteras-tarjeteros/billetera grande.jpg"
+    },
+
+    {
+        "id": 9,
+        "nombre": "Billetera Combinada",
+        "precio": 2600,
+        "imagen": "../imagenes/3.billeteras-tarjeteros/billetera combianda.jpg"
+    },
+
+    {
+        "id": 10,
+        "nombre": "Tarjetero Juvenil",
+        "precio": 800,
+        "imagen": "../imagenes/3.billeteras-tarjeteros/tarjetero-juvenil.jpg" 
+    },
+
+    {
+        "id": 11,
+        "nombre": "Matera Rústica",
+        "precio": 3800,
+        "imagen": "../imagenes/4materas/matera.jpg"
+    },
+
+    {
+        "id": 12,
+        "nombre": "Posa Mate",
+        "precio": 1800,
+        "imagen": "../imagenes/4materas/posa-mate.jpg" 
+    },
+
+    {
+        "id": 13,
+        "nombre": "Yerbera",
+        "precio": 2000,
+        "imagen": "../imagenes/4materas/yerbera.jpg"
+    },
+
+    {
+        "id": 14,
+        "nombre": "Porta set de almuerzo",
+        "precio": 3000,
+        "imagen": "../imagenes/4materas/portasetdealmuerzo.jpg"
+    },
+
+    {
+        "id": 15,
+        "nombre": "Bolso de mano",
+        "precio": 2400,
+        "imagen": "../imagenes/5accesorios-varios/riñoneracasual.jpg"
+    },
+
+    {
+        "id": 16,
+        "nombre": "Riñonera Green",
+        "precio": 2800,
+        "imagen": "../imagenes/5accesorios-varios/riñonera.jpg"
+    },
+
+    {
+        "id": 17,
+        "nombre": "Llaveritos a Elección",
+        "precio": 700,
+        "imagen": "../imagenes/5accesorios-varios/llaveritos.jpg"
+    },
+
+    {
+        "id": 18,
+        "nombre": "Set de Coletas",
+        "precio": 200,
+        "imagen": "../imagenes/5accesorios-varios/set coletas.jpg" 
+    },
+     
+    {
+        "id": 19,
+        "nombre": "Cinturón",
+        "precio": 2500,
+        "imagen": "../imagenes/5accesorios-varios/cinturones.jpg"
+    }
+]
