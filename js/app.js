@@ -83,7 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // Funciones
 function cargarProductos() {
-  fetch('../productos.json')
+  fetch('productos.json')
   .then(response => response.json())
   .then(data => {
     productos = data;
