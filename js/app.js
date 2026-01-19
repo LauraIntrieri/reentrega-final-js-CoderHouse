@@ -9,8 +9,6 @@ const buscador = document.getElementById("buscador");
 let articulosCarrito = [];
 let productos = []; 
 
-
-
 inicializarApp();
 function inicializarApp() {
   // cuando agregamos un producto presionaando "Agregar al Carrito"
@@ -176,10 +174,8 @@ function eliminarArticulo(e) {
   }
 }
 
-
 // Extrae el HTML del producto al que le dimos click
 function leerDatosProducto(producto) {
-
 
 // Crea un objeto con el contenido del producto actual
   const infoProducto = {
@@ -210,7 +206,6 @@ function leerDatosProducto(producto) {
 
   carritoHTML();
 }
-
 
 // Muestra el carrito de compras en el HTML
 function carritoHTML() {
